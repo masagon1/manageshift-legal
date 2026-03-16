@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Privacy Policy / プライバシーポリシー - ManageShift</title>
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body { font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif; line-height: 1.7; color: #1e293b; background: #f8fafc; padding: 2rem; }
+    .container { max-width: 800px; margin: 0 auto; background: white; border-radius: 12px; padding: 2.5rem; box-shadow: 0 1px 3px rgba(0,0,0,0.1); }
+    h1 { font-size: 1.5rem; margin-bottom: 0.5rem; color: #0f172a; }
+    h2 { font-size: 1.15rem; margin-top: 1.5rem; margin-bottom: 0.5rem; color: #1e40af; border-bottom: 1px solid #e2e8f0; padding-bottom: 0.25rem; }
+    p, li { font-size: 0.9rem; margin-bottom: 0.5rem; }
+    ul { padding-left: 1.5rem; margin-bottom: 0.75rem; }
+    .lang-toggle { display: flex; gap: 0.5rem; margin-bottom: 1.5rem; }
+    .lang-toggle button { padding: 0.4rem 1rem; border: 1px solid #cbd5e1; border-radius: 6px; background: white; cursor: pointer; font-size: 0.85rem; }
+    .lang-toggle button.active { background: #2563eb; color: white; border-color: #2563eb; }
+    .section { display: none; }
+    .section.active { display: block; }
+    .date { font-size: 0.8rem; color: #64748b; margin-bottom: 1rem; }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <div class="lang-toggle">
+      <button class="active" onclick="switchLang('en')">English</button>
+      <button onclick="switchLang('ja')">日本語</button>
+    </div>
+
+    <!-- English -->
+    <div id="en" class="section active">
+      <h1>Privacy Policy</h1>
+      <p class="date">Last updated: March 2026</p>
+
+      <h2>1. Introduction</h2>
+      <p>ManageShift ("we", "our", "the App") is a desktop application for single-store shift management. This Privacy Policy explains how we handle information when you use ManageShift.</p>
+
+      <h2>2. Data Storage</h2>
+      <p>All data created and managed by ManageShift is stored locally on your computer in a SQLite database file. We do not operate any cloud servers, and no data is transmitted over the internet during normal use of the application.</p>
+
+      <h2>3. Information We Collect</h2>
+      <p>ManageShift itself does not collect, transmit, or share any personal information. The following data is created and stored locally by you:</p>
+      <ul>
+        <li>Store information (name, business hours)</li>
+        <li>Staff profiles (names, employment type)</li>
+        <li>User accounts (login credentials stored as hashed values)</li>
+        <li>Shift schedules and attendance records</li>
+      </ul>
+
+      <h2>4. Microsoft Store</h2>
+      <p>ManageShift is distributed through the Microsoft Store. Microsoft may collect certain information related to your purchase and use of the application in accordance with their own privacy policy. We recommend reviewing the Microsoft Privacy Statement for details.</p>
+
+      <h2>5. Data Security</h2>
+      <p>Passwords are stored using bcrypt hashing. Session tokens use HMAC-SHA256 signatures. Since all data is stored locally, the security of your data depends on the security of your computer and operating system.</p>
+
+      <h2>6. Data Retention and Deletion</h2>
+      <p>All data remains on your local machine for as long as the application is installed. To delete all data, simply uninstall ManageShift. The database file in your AppData directory will be removed.</p>
+
+      <h2>7. Children's Privacy</h2>
+      <p>ManageShift is a business tool intended for use by adults managing store operations. We do not knowingly collect information from children.</p>
+
+      <h2>8. Changes to This Policy</h2>
+      <p>We may update this Privacy Policy from time to time. Changes will be included in application updates distributed through the Microsoft Store.</p>
+
+      <h2>9. Contact</h2>
+      <p>If you have questions about this Privacy Policy, please contact us through the Microsoft Store support channel for ManageShift.</p>
+    </div>
+
+    <!-- Japanese -->
+    <div id="ja" class="section">
+      <h1>プライバシーポリシー</h1>
+      <p class="date">最終更新日: 2026年3月</p>
+
+      <h2>1. はじめに</h2>
+      <p>ManageShift（以下「本アプリ」）は、単一店舗向けのシフト管理デスクトップアプリケーションです。本プライバシーポリシーは、ManageShiftをご利用いただく際の情報の取り扱いについて説明します。</p>
+
+      <h2>2. データの保存</h2>
+      <p>ManageShiftで作成・管理されるすべてのデータは、お使いのコンピュータ上のSQLiteデータベースファイルにローカル保存されます。クラウドサーバーは運用しておらず、通常のアプリケーション利用時にインターネットを通じてデータが送信されることはありません。</p>
+
+      <h2>3. 収集する情報</h2>
+      <p>ManageShift自体は、個人情報の収集、送信、共有を行いません。以下のデータは、お客様によってローカルに作成・保存されます：</p>
+      <ul>
+        <li>店舗情報（店舗名、営業時間）</li>
+        <li>スタッフプロフィール（氏名、雇用形態）</li>
+        <li>ユーザーアカウント（ログイン認証情報はハッシュ値として保存）</li>
+        <li>シフトスケジュールおよび勤怠記録</li>
+      </ul>
+
+      <h2>4. Microsoft Store</h2>
+      <p>ManageShiftはMicrosoft Storeを通じて配布されています。Microsoftは、自社のプライバシーポリシーに基づき、アプリケーションの購入・利用に関する一定の情報を収集する場合があります。詳細はMicrosoftプライバシーに関する声明をご確認ください。</p>
+
+      <h2>5. データセキュリティ</h2>
+      <p>パスワードはbcryptハッシュで保存されます。セッショントークンはHMAC-SHA256署名を使用しています。すべてのデータはローカルに保存されるため、データのセキュリティはお使いのコンピュータとオペレーティングシステムのセキュリティに依存します。</p>
+
+      <h2>6. データの保持と削除</h2>
+      <p>すべてのデータは、アプリケーションがインストールされている間、ローカルマシンに保持されます。すべてのデータを削除するには、ManageShiftをアンインストールしてください。AppDataディレクトリ内のデータベースファイルが削除されます。</p>
+
+      <h2>7. 児童のプライバシー</h2>
+      <p>ManageShiftは、店舗運営を管理する成人向けのビジネスツールです。児童から意図的に情報を収集することはありません。</p>
+
+      <h2>8. 本ポリシーの変更</h2>
+      <p>本プライバシーポリシーは随時更新される場合があります。変更はMicrosoft Storeを通じたアプリケーションアップデートに含まれます。</p>
+
+      <h2>9. お問い合わせ</h2>
+      <p>本プライバシーポリシーに関するご質問は、Microsoft StoreのManageShiftサポートチャネルよりお問い合わせください。</p>
+    </div>
+  </div>
+
+  <script>
+    function switchLang(lang) {
+      document.querySelectorAll('.section').forEach(s => s.classList.remove('active'));
+      document.querySelectorAll('.lang-toggle button').forEach(b => b.classList.remove('active'));
+      document.getElementById(lang).classList.add('active');
+      event.target.classList.add('active');
+    }
+  </script>
+</body>
+</html>
